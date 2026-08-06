@@ -5,7 +5,6 @@ Final-year BCA student at CHRIST (Deemed to be University), Bengaluru, with a fo
 - 🔍 Currently exploring business analysis in fintech and banking
 - 🎮 Building skills in game development on the side
 - 💼 Web development intern at OneThe416 Technologies Pvt. Ltd.
-- ✍️ Co-founder, The Menorah Journal, CHRIST University
 - 🏅 Former Sports Council leadership role
 - 📫 Reach me: keshavram460373@gmail.com
 
